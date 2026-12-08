@@ -31,3 +31,11 @@ Your reflection should be approximately 150–200 words and address the followin
 2. What challenges did you encounter, and how did you overcome them?
 3. Compare BFS and DFS conceptually and describe real-world applications and use cases.
 
+I learned how to build a graph in Python using a dictionary. Each place on my "city map" has a list of the places it 
+connects to. I also learned that BFS uses a queue to visit the closest places first and keeps track of visited places 
+so it does not repeat.
+My biggest challenge was getting KeyError messages. My program crashed when it looked for places that weren't in my 
+graph. I read the error messages to find the problem. Then I added a check to make sure the starting place
+exists.
+DFS follows one path to the end, then goes back and tries another. BFS is good for finding the route with the fewest stops.
+DFS can be used for  solving mazes and bfs can be good for mapping/seaching the rout with the fewest routes.
